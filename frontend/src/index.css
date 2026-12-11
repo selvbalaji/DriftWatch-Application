@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{background:#0a1224;color:#dbe4f5;font-family:"Segoe UI Variable",system-ui,sans-serif}
+input,select{background:#0a1224;border:1px solid #2a3a5f;border-radius:6px;padding:.45rem .6rem;max-width:100%}
+.btn{background:#4c7dff;color:#fff;border-radius:6px;padding:.45rem .9rem;transition:filter .15s}
+.btn:hover{filter:brightness(1.15)} .btn:disabled{opacity:.5}
+.panel{background:#111c36;border:1px solid #1f2d4f;border-radius:10px;padding:1rem;overflow-x:auto}
+td,th{text-align:left;padding:.4rem .8rem .4rem 0;white-space:nowrap}
